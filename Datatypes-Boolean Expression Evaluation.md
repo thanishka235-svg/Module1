@@ -20,11 +20,11 @@ To write a Python program that evaluates and prints the results of boolean and a
 
 
 ## Output
-
 a is False
 b is True
 c: 2
 d: 9
+
 
 ## Result
 The Python program to evaluate and print the results of boolean and arithmetic expressions involving True and False was successfully executed, and the output was verified.
