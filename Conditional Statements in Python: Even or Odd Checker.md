@@ -13,16 +13,8 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
-a = int(input("Enter an integer: "))
+<img width="387" height="187" alt="Screenshot 2026-12-19 202344" src="https://github.com/user-attachments/assets/138df68e-3095-4585-87a0-4d94d80b5fe8" />
 
-if a % 2 == 0:
-   
-   print("EVEN")
-
-
-else:
-  
-   print("ODD")
 
 ## Output
 Input: 4 → Output: EVEN (since 4 % 2 == 0)
