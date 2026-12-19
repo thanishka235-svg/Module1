@@ -20,10 +20,9 @@ To write a Python program that evaluates and prints the results of boolean and a
 
 
 ## Output
-a is False
-b is True
-c: 2
-d: 9
+
+<img width="145" height="147" alt="Screenshot 2026-12-19 202818" src="https://github.com/user-attachments/assets/9b589c86-9362-4057-82ff-603da402014b" />
+
 
 
 ## Result
